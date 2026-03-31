@@ -90,7 +90,8 @@
   <a href="https://github.com/aryansingh0710">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="mailto:itsaryan0710@gmail.com">
+  <a href="mailto:githubmail0710@gmail.com
+">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail" />
   </a>
 </p>
