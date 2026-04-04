@@ -82,7 +82,10 @@
 ---
 
 ## 📫 Connect With Me
-
+<p align="center">
+  <a href="https://aryansingh00.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
 <p align="center">
   <a href="https://www.linkedin.com/in/aryan-singh-ba6000252">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin" />
